@@ -17,6 +17,6 @@ dependencies:
   - r-viridis
   # # ggtre
   # - bioconductor-ggtree
-  # # NJ tree from distance matrix
-  # - perl-bioperl
+  # NJ tree from distance matrix
+  - bioconda::perl-bioperl
   #- biopython
