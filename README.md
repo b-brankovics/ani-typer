@@ -198,17 +198,6 @@ bin/tree-ANI-heatmap.R example/rooted-ANI.nwk example/ANI.tsv ANIplot.pdf
 ![Example ANI plot](example/ANIplot.png)
 
 
-### ggtree-ANI-heatmap.R
-
-This R script creates PDF file with a tree and heatmap based on newick tree and TSV file.
-You need to specify the `offset` variable for `gheatmap`, which has to be adjust for each data set.
-
-```bash
-# offset for larger data set ~0.01
-# offset for few strains ~0.6
-Rscript ./bin/ggtree-ANI-heatmap.R tree.nwk ANI.tsv 0.015
-```
-
 ### Converting TSV distance matrix to phylip format
 
 It is fairly easy to convert a TSV to phylip format.
