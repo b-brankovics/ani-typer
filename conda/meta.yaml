@@ -1,11 +1,16 @@
 package:
   name: ani-typer
-  version: "1.0.0"
+  version: "1.1.0"
 
 source:
   path: ..
 
+build:
+  number: 1
+
 requirements:
+  host:
+    - perl=5.32
   run:
     - bioconda::pyani
     - bioconda::fastani
@@ -16,6 +21,8 @@ requirements:
     - conda-forge::r-circlize
     - bioconda::bioconductor-complexheatmap
     - conda-forge::r-viridis
+    - perl=5.32
+    - bioconda::perl-bioperl
 
 about:
   home: https://github.com/b-brankovics/ani-typer
