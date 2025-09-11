@@ -1,0 +1,28 @@
+package:
+  name: ani-typer
+  version: "1.0.0"
+
+source:
+  path: ..
+
+requirements:
+  run:
+    - bioconda::pyani
+    - bioconda::fastani
+    - conda-forge::r-base=4.3
+    - conda-forge::r-dendextend
+    - conda-forge::r-phylogram
+    - conda-forge::r-phangorn
+    - conda-forge::r-circlize
+    - bioconda::bioconductor-complexheatmap
+    - conda-forge::r-viridis
+
+about:
+  home: https://github.com/b-brankovics/ani-typer
+  license: GPL3
+  summary: 'Tools for using ANI or distance data for typing'
+  description: |
+    This is a collection of tools that are usefuly for analysing similarity or
+    distance data of different samples or isolates. The original focus was on
+    using ANI data for bacterial samples, but there are other data where parts
+    of the tools and approaches can be useful.
