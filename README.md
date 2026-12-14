@@ -112,10 +112,6 @@ d = 1 - ANI
 ```
 Where $`ANI \in [0,1]`$
 
-### fix-matrix.pl
-
-This script converts the `.matrix` output of fastANI into a TSV format ANI matrix (where scores are 0-1).
-
 ### nj-for-phylip-distance-matrix.pl
 
 This script calculates a neigbor-joining tree based on a phylip fomrat distance matrix and prints a newick format tree as output.
