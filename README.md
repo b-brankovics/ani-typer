@@ -1,5 +1,8 @@
 # ANI-typer
 
+[![bioconda version badge](https://anaconda.org/bioconda/ani-typer/badges/version.svg)](https://anaconda.org/channels/bioconda/packages/ani-typer/overview)
+![bioconda downloads badge](https://anaconda.org/bioconda/ani-typer/badges/downloads.svg)
+
 This is a collection of tools that are usefuly for analysing similarity
 or distance data of different samples or isolates. The original focus
 was on using ANI data for bacterial samples, but there are other data
@@ -17,7 +20,12 @@ Types:
 
 ## Getting started
 
-You can create a conda environment based on [`ani-typer.yml`](ani-typer.yml):
+You can install the tools using conda:
+
+```bash
+conda install bioconda::ani-typer
+```
+**Or** you can download/clone the repository and create a conda environment based on [`ani-typer.yml`](ani-typer.yml):
 
 ```bash
 # Create a new environment based on the specifications
